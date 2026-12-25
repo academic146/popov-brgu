@@ -1,0 +1,26 @@
+{
+  "discipline": "Введение в профессиональную карьеру \"Мехатроника и робототехника\"",
+  "specialty": "Мехатроника и робототехника (15.03.06)",
+  "lecture": 1,
+  "topic": "Кто такой мехатроник и робототехник",
+  "date": "2026-12-22",
+  "slides": 10,
+  "duration_min": 90,
+  "labs": "нет (оборудование лаб. МиР — позже)",
+  "improved_by": "DeepSeek V4.1 Flash 1214 Free (opencode/deepseek-v4.1-flash-free)",
+  "improvement": "переходы, единая терминология, убраны повторы, расшифровки BLDC/LIDAR/AMR/AGV/breadboard; факты, числа, URL, [ВИЗУАЛ] сохранены",
+  "words": { "draft": 1641, "improved": 1901 },
+  "visual": "inline-SVG/CSS: три кита, узел-vs-робот, карта 5 отраслей, mind-map ролей, timeline дня, сварочная ячейка, захват стакана, чек-лист итогов",
+  "sources": [
+    "https://spbspecials.rbc.ru/future-education-spbstu-mechatronics-robotics",
+    "https://synergy.ru/about/education_articles/speczialnosti/speczialnost_mexatronika_i_robototexnika",
+    "https://proforientator.ru/professions/inzhener-robototekhnik-inzhener-mekhatronik-mobilnyy-robototekhnik/",
+    "https://checkroi.ru/blog/professiya-mehatronika-i-robototehnika"
+  ],
+  "files": {
+    "lecture": "lecture-1-kto-takoy-mehatronik.md",
+    "lecture_draft": "lecture-1-kto-takoy-mehatronik.draft.md",
+    "presentation": "presentation-1-kto-takoy-mehatronik.html",
+    "pdf": "presentation-1-kto-takoy-mehatronik.pdf"
+  }
+}

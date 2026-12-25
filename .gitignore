@@ -1,0 +1,19 @@
+# Временные и служебные файлы Office / Word / Excel
+~$*
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+
+# Операционная система
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE / редакторы
+.vscode/
+.idea/
+
+# Локальные тестовые сборки
+*-test.html
