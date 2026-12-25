@@ -118,7 +118,7 @@ if ($allDisciplineDocsOk) { Add-Ok "Discipline structure and output artifacts" }
 # 3. Empty folders and temp files
 $emptyDirs = @()
 foreach ($dir in Get-ChildItem -LiteralPath $root -Directory -Recurse -Force) {
-    if ($dir.Name -eq '.git') { continue }
+    if ($dir.Name -eq '.git' -or $dir.FullName -match '\\\.git($|\\)') { continue }
     $first = Get-ChildItem -LiteralPath $dir.FullName -Force | Select-Object -First 1
     if (-not $first) { $emptyDirs += $dir.FullName }
 }
