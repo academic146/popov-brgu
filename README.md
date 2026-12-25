@@ -115,7 +115,7 @@ PDF сохранится рядом с HTML. Полный чек-лист про
 
 - **Название проекта:** «Лекции ИИ — интерактивные лекции и презентации для преподавателя вуза».
 - **Автор:** Попов Вячеслав Юрьевич, к.т.н., доцент, БрГУ.
-- **Репозиторий:** `https://github.com/academic145/popov-brgu` (публичный).
+- **Репозиторий:** `https://github.com/academic146/popov-brgu` (публичный).
 - Локальный git-репозиторий уже инициализирован, первый коммит сделан (ветка `main`).
 
 Как выложить проект на GitHub (нужны браузер, Git for Windows и несколько минут):
@@ -128,7 +128,7 @@ PDF сохранится рядом с HTML. Полный чек-лист про
    ```
 3. Откройте PowerShell в папке проекта (в Проводнике: Shift + правый клик по папке → «Открыть окно PowerShell здесь») и выполните:
    ```
-   git remote add origin https://github.com/academic145/popov-brgu.git
+   git remote add origin https://github.com/academic146/popov-brgu.git
    git push -u origin main
    ```
    При первом `push` GitHub попросит вход: логин и **Personal Access Token** вместо пароля (GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens; дайте токену доступ к созданному репозиторию).
